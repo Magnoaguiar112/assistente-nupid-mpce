@@ -26,6 +26,15 @@ claude plugin marketplace add Magnoaguiar112/assistente-nupid-mpce
 claude plugin install assistente-nupid@nupid-mpce
 ```
 
+## Folha timbrada do MP
+
+A pasta [folha-timbrada](folha-timbrada) traz os dois modelos de folha timbrada da 18ª Promotoria de Justiça de Fortaleza, em Word e com a prévia em PDF:
+
+- `folha-timbrada-mpce-pecas-judiciais.docx`: peças judiciais (representação, parecer, ação, recurso);
+- `folha-timbrada-mpce-oficios-e-extrajudiciais.docx`: ofícios, despachos, portarias e demais documentos do procedimento.
+
+São os mesmos arquivos que a skill usa em todos os documentos que gera (pasta `assets` da skill), com margens esquerda e direita de 2 cm, cabeçalho com o brasão do MPCE e rodapé com o endereço e os contatos da Promotoria. Para usar fora da skill, abra o modelo no Word e salve com outro nome antes de escrever.
+
 ## Conteúdo
 
 - `plugins/assistente-nupid/skills/mpce-pessoa-com-deficiencia/`: a skill completa (SKILL.md, references com legislação, jurisprudência e modelos, scripts, timbres, calendário, testes e MANIFESTO.json com o SHA-256 de cada arquivo).
