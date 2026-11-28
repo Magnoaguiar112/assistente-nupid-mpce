@@ -1,0 +1,158 @@
+{
+  "_sobre": "Dias sem expediente usados por scripts/calcular_prazo.py. Os feriados fixos e os móveis (calculados a partir da Páscoa) valem todo ano; os atos de cada ano (TJCE e PGJ) ficam em 'anos', com a fonte. Atualizar em dezembro, quando sair a portaria do TJCE do ano seguinte, e sempre que a PGJ declarar ponto facultativo (references/prazos.md, seção 8). Conferido em 28/11/2026.",
+  "fixos": [
+    {
+      "dia": "01-01",
+      "nome": "Confraternização Universal",
+      "tipo": "feriado",
+      "fonte": "Lei 662/1949, art. 1º, na redação da Lei 10.607/2002"
+    },
+    {
+      "dia": "03-19",
+      "nome": "São José (feriado em Fortaleza)",
+      "tipo": "feriado",
+      "fonte": "Lei municipal 8.796/2003 (Fortaleza)"
+    },
+    {
+      "dia": "03-25",
+      "nome": "Data Magna do Ceará",
+      "tipo": "feriado",
+      "fonte": "Constituição do Estado do Ceará, art. 18, parágrafo único (EC 73/2011); Lei 9.093/1995, art. 1º, II"
+    },
+    {
+      "dia": "04-21",
+      "nome": "Tiradentes",
+      "tipo": "feriado",
+      "fonte": "Lei 662/1949, art. 1º, na redação da Lei 10.607/2002"
+    },
+    {
+      "dia": "05-01",
+      "nome": "Dia do Trabalho",
+      "tipo": "feriado",
+      "fonte": "Lei 662/1949, art. 1º, na redação da Lei 10.607/2002"
+    },
+    {
+      "dia": "08-15",
+      "nome": "Nossa Senhora da Assunção (feriado em Fortaleza)",
+      "tipo": "feriado",
+      "fonte": "Lei municipal 8.796/2003 (Fortaleza)"
+    },
+    {
+      "dia": "09-07",
+      "nome": "Independência do Brasil",
+      "tipo": "feriado",
+      "fonte": "Lei 662/1949, art. 1º, na redação da Lei 10.607/2002"
+    },
+    {
+      "dia": "10-12",
+      "nome": "Nossa Senhora Aparecida",
+      "tipo": "feriado",
+      "fonte": "Lei 6.802/1980"
+    },
+    {
+      "dia": "11-02",
+      "nome": "Finados",
+      "tipo": "feriado",
+      "fonte": "Lei 662/1949, art. 1º, na redação da Lei 10.607/2002"
+    },
+    {
+      "dia": "11-15",
+      "nome": "Proclamação da República",
+      "tipo": "feriado",
+      "fonte": "Lei 662/1949, art. 1º, na redação da Lei 10.607/2002"
+    },
+    {
+      "dia": "11-20",
+      "nome": "Dia Nacional de Zumbi e da Consciência Negra",
+      "tipo": "feriado",
+      "fonte": "Lei 14.759/2023"
+    },
+    {
+      "dia": "12-08",
+      "nome": "Dia da Justiça",
+      "tipo": "judicial",
+      "fonte": "Portaria TJCE 2924/2025, anexo único"
+    },
+    {
+      "dia": "12-25",
+      "nome": "Natal",
+      "tipo": "feriado",
+      "fonte": "Lei 662/1949, art. 1º, na redação da Lei 10.607/2002"
+    }
+  ],
+  "moveis": [
+    {
+      "pascoa": -48,
+      "nome": "Carnaval (segunda-feira)",
+      "tipo": "ponto",
+      "fonte": "ponto facultativo: conferir o ato do ano"
+    },
+    {
+      "pascoa": -47,
+      "nome": "Carnaval (terça-feira)",
+      "tipo": "ponto",
+      "fonte": "ponto facultativo: conferir o ato do ano"
+    },
+    {
+      "pascoa": -46,
+      "nome": "Quarta-feira de Cinzas (expediente reduzido)",
+      "tipo": "reduzido",
+      "fonte": "ponto facultativo até as 14h no TJCE: conferir o ato do ano"
+    },
+    {
+      "pascoa": -3,
+      "nome": "Quinta-feira Santa",
+      "tipo": "ponto",
+      "fonte": "ponto facultativo: conferir o ato do ano"
+    },
+    {
+      "pascoa": -2,
+      "nome": "Sexta-feira da Paixão",
+      "tipo": "feriado",
+      "fonte": "Lei 9.093/1995, art. 2º; Lei municipal 8.796/2003 (Fortaleza)"
+    },
+    {
+      "pascoa": 60,
+      "nome": "Corpus Christi (feriado em Fortaleza)",
+      "tipo": "feriado",
+      "fonte": "Lei municipal 8.796/2003 (Fortaleza)"
+    }
+  ],
+  "anos": {
+    "2026": {
+      "fonte": "Portaria TJCE 2924/2025 (calendário de jan/2026 a jan/2027); Portarias TJCE 727/2026 (13/4), 1169/2026 (5/6) e 2428/2026 (30/10); Lei municipal 11.649/2026 (13/4)",
+      "confirmados": [
+        "2026-02-16",
+        "2026-02-17",
+        "2026-02-18",
+        "2026-04-02"
+      ],
+      "feriado": [
+        {
+          "data": "2026-04-13",
+          "nome": "300 anos de Fortaleza",
+          "fonte": "Lei municipal 11.649/2026"
+        }
+      ],
+      "judicial": [
+        {
+          "data": "2026-06-05",
+          "nome": "Dia seguinte a Corpus Christi",
+          "fonte": "Portaria TJCE 1169/2026"
+        },
+        {
+          "data": "2026-10-30",
+          "nome": "Dia do Servidor Público Estadual (transferido de 28/10)",
+          "fonte": "Portaria TJCE 2428/2026"
+        },
+        {
+          "de": "2026-12-20",
+          "ate": "2027-01-06",
+          "nome": "Recesso natalino (sem expediente forense)",
+          "fonte": "Portaria TJCE 2924/2025, anexo único"
+        }
+      ],
+      "mpce": []
+    }
+  }
+}

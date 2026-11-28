@@ -1,0 +1,9 @@
+{
+  "name": "assistente-nupid",
+  "version": "1.5.6",
+  "description": "Assistente do Nupid (MPCE) na defesa da pessoa com deficiência, da pessoa idosa e de criança e adolescente: análise de autos, peças, ofícios, pareceres e modelos em Word.",
+  "author": {
+    "name": "Magno Aguiar"
+  },
+  "keywords": ["mpce", "nupid", "ministerio-publico", "pessoa-com-deficiencia", "pessoa-idosa", "eca"]
+}

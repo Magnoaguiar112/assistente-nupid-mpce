@@ -1,0 +1,19 @@
+# Perfil do gabinete
+
+Dados usados no cabeçalho, nos ofícios e no fecho dos documentos, tirados dos modelos da própria Promotoria (petição inicial de 2025 e procedimento administrativo de 2026). Se a skill for instalada por outro membro, corrigir este arquivo na instalação. Dado que mudar: atualizar a skill (references/atualizacao.md).
+
+- Membro: Isabel Cristina Mesquita Guerra
+- Cargo, como sai no fecho: Promotora de Justiça
+- Órgão de execução: 18ª Promotoria de Justiça de Fortaleza, que atua como 4ª Promotoria de Justiça de Defesa do Idoso e da Pessoa com Deficiência
+- Atribuição: tutela individual e coletiva da pessoa com deficiência (Res. 053/2019-OECPJ). Caso só de pessoa idosa vai à Sepid para redistribuição às Promotorias da pessoa idosa do Nupid, com a análise e as urgências já feitas (references/pessoa-idosa.md, seção 1); se a skill for instalada em Promotoria da pessoa idosa, trocar esta linha
+- Endereço: Rua Maria Alice Ferraz, n. 120, sala 117, Luciano Cavalcante, Fortaleza/CE
+- Contatos: (85) 3226-4965 e (85) 9 8563-2893
+- E-mail institucional: 18prom.fortaleza@mpce.mp.br
+- Fecho: "Fortaleza/CE, 28 de novembro de 2026.", com a data do sistema por extenso, que o gerador escreve no lugar de <<Data ao finalizar>> (a data do protocolo, quando pedida, entra com --data), nome, cargo e "Assinado por certificação digital"
+- Numeração dos procedimentos: padrão 09.AAAA.NNNNNNNN-D (por exemplo, Procedimento Administrativo n. 09.2026.00012345-6)
+- Ofícios: "OFÍCIO Nº <<número>>/AAAA/18ª PmJFOR/MPCE", com o procedimento e "(favor mencionar na resposta)", local e data à direita, endereçamento, assunto, vocativo, prazo com base legal, resposta por 18prom.fortaleza@mpce.mp.br, "Atenciosamente," e assinatura (references/oficios-e-expedientes.md, seção 2). Envio pela secretaria, com certidão de envio e comprovantes
+- Margens: esquerda e direita de 2 cm em todos os documentos (pedido do gabinete)
+- Atuação com crianças e adolescentes com deficiência (TEA, rede de neurodesenvolvimento, acessibilidade escolar): references/crianca-e-adolescente.md
+- Timbres: assets/timbre-judicial.docx (peças judiciais) e assets/timbre-extrajudicial.docx (documentos do procedimento)
+- Rede local de referência: SDHDS, com a Coordenadoria Especial da Pessoa com Deficiência (Copedef) e a Coordenadoria Especial da Pessoa Idosa (Coid), Cras e Creas (assistência social); SMS, CAPS e Espaço Girassol (saúde); Sesa (rede estadual); Etufor (gratuidade e acessibilidade no transporte); DPIPD (Polícia Civil); Comdef e CMDPI (conselhos municipais); NATEC (apoio técnico do MPCE). Detalhes e normas municipais em references/fortaleza.md; nomes e endereços mudam com a gestão, então conferir antes de oficiar
+- Preferências do gabinete sobre os documentos: jurisprudência sempre no texto, nunca em nota de rodapé (references/escrita-humanizada.md, seção 5.3); dispositivo citado sem transcrição vai em nota de rodapé com o texto conferido e o link, e a nota pode ter negrito explicativo; nomes por extenso de adultos, crianças e adolescentes nas peças e nos expedientes do processo, e nada que identifique criança ou adolescente no que for a público (references/crianca-e-adolescente.md, seção 10); data do sistema por extenso no fecho, escrita pelo gerador no lugar de <<Data ao finalizar>>; peça de ato infracional completa, com jurisprudência no texto para cada tese e antecedentes só quando houver dados nos autos (consulta integrada, certidão juntada, fichário, declarações), sem campo a preencher nem suposição (references/crianca-e-adolescente.md, seção 11-A); representação de um adolescente e remissão de outro podem ir na mesma peça; sem travessão e sem quebra de página; todo prazo com o artigo e a lei; a peça que manda enviar algo ou anuncia expediente sai sempre com o Word de expedientes pronto, com os endereços preenchidos quando houver fonte, e esse Word acompanha toda nova versão da peça

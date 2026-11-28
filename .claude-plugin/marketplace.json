@@ -1,0 +1,15 @@
+{
+  "name": "nupid-mpce",
+  "description": "Assistente do Nupid do Ministério Público do Estado do Ceará: pessoa com deficiência, pessoa idosa, criança e adolescente.",
+  "owner": {
+    "name": "Magno Aguiar"
+  },
+  "plugins": [
+    {
+      "name": "assistente-nupid",
+      "source": "./plugins/assistente-nupid",
+      "description": "Analisa autos e redige peças, ofícios, pareceres e modelos em Word para a Promotoria do Nupid (MPCE).",
+      "version": "1.5.6"
+    }
+  ]
+}

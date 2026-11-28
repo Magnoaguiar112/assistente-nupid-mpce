@@ -1,0 +1,138 @@
+{
+ "_sobre": "Resultados esperados de scripts/testar_skill.py. Os casos com destinatário e os prazos usam as cópias congeladas de tests/fixtures (cadastro e calendário), não os arquivos vivos do gabinete. Ao mudar de propósito o gerador, o verificador, a calculadora ou um caso, atualize aqui e registre no CHANGELOG.",
+ "casos": {
+  "arquivamento.md": {
+   "notas": 6,
+   "verificador": {
+    "ERRO": 0,
+    "PENDÊNCIA": 0,
+    "AVISO": 0
+   }
+  },
+  "expedientes.md": {
+   "notas": 8,
+   "verificador": {
+    "ERRO": 0,
+    "PENDÊNCIA": 10,
+    "AVISO": 0
+   }
+  },
+  "oficio-cadastro.md": {
+   "notas": 0,
+   "contem": [
+    "SECRETÁRIO(A) MUNICIPAL DA EDUCAÇÃO DE FORTALEZA",
+    "60170-173",
+    "A/C Coordenadoria de Educação Inclusiva"
+   ],
+   "verificador": {
+    "ERRO": 0,
+    "AVISO": 0
+   }
+  },
+  "acessivel.md": {
+   "acessivel": true,
+   "notas": 0,
+   "contem": [
+    "ONDE ESTÁ NA LEI"
+   ],
+   "verificador": {
+    "ERRO": 0,
+    "AVISO": 1
+   }
+  },
+  "minuta-revisao.md": {
+   "verificador": {
+    "ERRO": 0,
+    "AVISO": 8
+   },
+   "rotulos": [
+    "prazo sem artigo e lei",
+    "fundamento genérico",
+    "termo superado",
+    "expediente anunciado na peça"
+   ]
+  },
+  "publicacao.md": {
+   "verificador": {
+    "ERRO": 3
+   },
+   "rotulos": [
+    "CPF em documento publicável",
+    "CID em documento publicável",
+    "possível nome de criança ou adolescente",
+    "endereço em documento publicável"
+   ]
+  },
+  "juris-nota.md": {
+   "verificador": {
+    "ERRO": 1
+   },
+   "rotulos": [
+    "jurisprudência em nota de rodapé"
+   ]
+  },
+  "data-digitada.md": {
+   "notas": 0,
+   "verificador": {
+    "ERRO": 0,
+    "PENDÊNCIA": 0,
+    "AVISO": 1
+   },
+   "rotulos": [
+    "data do fecho diferente da data do sistema"
+   ]
+  },
+  "antecedentes-sem-dados.md": {
+   "notas": 0,
+   "verificador": {
+    "ERRO": 0,
+    "PENDÊNCIA": 1,
+    "AVISO": 2
+   },
+   "rotulos": [
+    "antecedentes sem dados nos autos"
+   ]
+  }
+ },
+ "revisao": {
+  "trocas": 5,
+  "comentarios_min": 3
+ },
+ "prazos": [
+  {
+   "inicio": "04/12/2026",
+   "dias": 10,
+   "quem": "terceiro",
+   "vencimento": "2026-12-18"
+  },
+  {
+   "inicio": "04/12/2026",
+   "dias": 15,
+   "ambito": "judicial",
+   "vencimento": "2027-01-28"
+  },
+  {
+   "inicio": "12/02/2026",
+   "dias": 3,
+   "vencimento": "2026-02-17"
+  },
+  {
+   "inicio": "12/02/2026",
+   "dias": 3,
+   "quem": "terceiro",
+   "vencimento": "2026-02-19"
+  },
+  {
+   "inicio": "15/08/2026",
+   "dias": 10,
+   "corridos": true,
+   "vencimento": "2026-08-25"
+  },
+  {
+   "inicio": "05/01/2027",
+   "dias": 5,
+   "ambito": "judicial",
+   "vencimento": "2027-01-27"
+  }
+ ]
+}
